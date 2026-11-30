@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HelmPoint · La app para tu equipo en campo</title>
+<title>HelmPoint · La app para tu equipo de operación</title>
 <meta name="description" content="HelmPoint: ubicación, formularios, fotos y firma desde el celular, con o sin señal. Panel web en tiempo real, autorización de cierres, MFA y conexión con Claude o ChatGPT.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=20261121b">
+<link rel="stylesheet" href="assets/styles.css?v=20261130a">
 </head>
 <body>
 <div id="app"></div>
@@ -38,7 +38,7 @@
     <div class="wrap">
       <div class="hero-g">
         <div class="hero-t">
-          <span class="kick">App para equipos en campo</span>
+          <span class="kick">App para equipos de operación</span>
           <h1>Cada visita, de principio a fin.</h1>
           <p class="lead" style="font-size:17.5px">Tu equipo registra en el celular ubicación, formulario, fotos y firma, con o sin señal. Tú ves cada actividad avanzar en el panel.</p>
           <div class="hx">
@@ -121,7 +121,7 @@
             <sc-if value="{{ st.f1 }}"><div class="fade">
               <div class="win" style="left:24px;top:60px;width:372px;padding:20px">
                 <b style="display:block;font-size:17px;font-weight:700;letter-spacing:-0.02em">Nueva actividad</b>
-                <span style="display:block;margin-top:3px;font-size:12px;color:#7E7F8C">Asigna una actividad a tu equipo en campo.</span>
+                <span style="display:block;margin-top:3px;font-size:12px;color:#7E7F8C">Asigna una actividad a tu equipo de operación.</span>
                 <div style="display:flex;flex-direction:column;gap:11px;margin-top:16px">
                   <label class="fld">Tipo de actividad *<span>Mantenimiento preventivo · 5 pasos<em style="margin-left:auto;display:flex;color:#7E7F8C">{{ I.chevD14 }}</em></span></label>
                   <label class="fld">Asignado a *<span><i class="av" style="width:20px;height:20px;font-size:8.5px;font-style:normal">JT</i>Jorge Treviño</span></label>
@@ -240,7 +240,7 @@
       <div style="background:#F4F4F7;border-radius:36px;padding:64px 48px">
         <div class="rv" style="text-align:center;display:flex;flex-direction:column;align-items:center">
           <span class="kick">Lo que incluye</span>
-          <h2 class="h2" style="max-width:640px">Todo lo que una operación en campo necesita</h2>
+          <h2 class="h2" style="max-width:640px">Todo lo que tu operación necesita</h2>
           <p class="lead" style="text-align:center">Sin módulos extra ni letras chiquitas. Esto viene en todos los planes.</p>
         </div>
         <div class="bento">
@@ -267,10 +267,10 @@
           <div class="card rv fc w2">
             <span class="fc-i g">{{ I.fShield }}</span>
             <b>MFA y roles</b>
-            <p>Verificación en dos pasos y permisos por sección para admin, supervisor y campo.</p>
+            <p>Verificación en dos pasos y permisos por sección para admin, supervisor y operación.</p>
             <div class="fx">
               <div class="fx-otp"><i class="ok">4</i><i class="ok">8</i><i class="ok">2</i><i class="on">9</i><i></i><i></i></div>
-              <div class="fx-roles"><span style="background:#7C3AED;color:#fff">Admin</span><span style="background:#F3EEFF;color:#5B21B6">Supervisor</span><span>Campo</span></div>
+              <div class="fx-roles"><span style="background:#7C3AED;color:#fff">Admin</span><span style="background:#F3EEFF;color:#5B21B6">Supervisor</span><span>Operación</span></div>
             </div>
           </div>
           <div class="card rv fc w2">
@@ -305,7 +305,7 @@
         <div class="ai-band-t">
           <span class="ai-band-k">{{ I.fSparkle }}Asistente con IA</span>
           <h2>Conecta HelmPoint con Claude o ChatGPT.</h2>
-          <p>Consulta actividades, genera formularios a partir de un PDF, asigna trabajo y configura avisos desde la conversación.</p>
+          <p>Consulta actividades, genera formularios a partir de un PDF, asigna trabajo y configura avisos desde la conversación. Y con la memoria compartida, lo que decide un administrador lo encuentra el siguiente.</p>
           <div class="ai-band-b">
             <a href="asistente.html" class="btn p">Conecta tu IA {{ I.arrowR }}</a>
             <a href="asistente.html#capacidades" class="ai-band-l">Ver todo lo que puede hacer {{ I.chevR }}</a>
@@ -325,7 +325,7 @@
       <div class="rv" style="text-align:center;display:flex;flex-direction:column;align-items:center">
         <span class="kick">Precios</span>
         <h2 class="h2">Un precio por equipo, con 5 usuarios incluidos.</h2>
-        <p class="lead" style="text-align:center">Tú decides la combinación: administradores, supervisores o usuarios de campo.</p>
+        <p class="lead" style="text-align:center">Tú decides la combinación: administradores, supervisores o usuarios de operación.</p>
         <div role="group" style="display:flex;gap:4px;padding:4px;border-radius:999px;background:#F4F4F7;margin-top:24px">
           <sc-for list="{{ billing }}" as="b"><button type="button" aria-pressed="{{ b.aria }}" onClick="{{ b.on }}" style="height:40px;padding:0 18px;border:0;border-radius:999px;background:{{ b.bg }};color:{{ b.fg }};box-shadow:{{ b.sh }};font-size:14px;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:8px">{{ b.t }}<sc-if value="{{ b.save }}"><span style="height:22px;padding:0 8px;border-radius:999px;background:#E4F5E9;color:#11753A;font-size:11.5px;font-weight:700;display:flex;align-items:center">−17%</span></sc-if></button></sc-for>
         </div>
@@ -340,12 +340,13 @@
             <sc-if value="{{ p.yearly }}"><span style="margin-top:6px;font-size:12.5px;font-weight:600;color:#7E7F8C">{{ p.yearly }}</span></sc-if>
             <div class="seats" style="background:{{ p.seatBg }}"><span class="seats-a"><sc-for list="{{ p.seats }}" as="u"><i class="{{ u.cls }}">{{ u.ic }}</i></sc-for></span><span><b>{{ p.seatT }}</b><small>{{ p.seatD }}</small></span></div>
             <div style="display:flex;flex-direction:column;gap:10px;margin:18px 0 26px">
-              <sc-for list="{{ p.items }}" as="it"><span style="display:flex;gap:10px;align-items:center;font-size:14.5px;color:#4B4C58"><span class="chk">{{ I.checkXs }}</span>{{ it.t }}</span></sc-for>
+              <sc-for list="{{ p.items }}" as="it"><span style="display:flex;gap:10px;align-items:center;font-size:14.5px;color:#4B4C58"><span class="{{ it.cls }}">{{ it.ic }}</span><span style="color:{{ it.tc }}">{{ it.t }}</span></span></sc-for>
             </div>
             <a href="#demo" class="btn {{ p.btn }}" style="margin-top:auto;justify-content:center">{{ p.cta }}</a>
           </div>
         </sc-for>
       </div>
+      <p class="plans-note rv"><b>Memoria del asistente.</b> Se renueva cada mes. ¿Necesitas más? Agrega créditos extra: no caducan. Si se agotan los del mes, la memoria se pausa hasta el día 1 y el resto de HelmPoint sigue funcionando igual.</p>
     </div>
   </section>
 
@@ -355,7 +356,7 @@
       <div class="rv">
         <span class="kick">Preguntas</span><h2 class="h2">Lo que siempre nos preguntan.</h2>
         <p class="lead">Respuestas cortas. Si tu duda es sobre tu operación en particular, mejor la vemos en una demo.</p>
-        <div class="fq-more"><b>¿Otra duda?</b><p>Cuéntanos cómo trabaja tu equipo en campo y lo configuramos a tu flujo.</p><div class="fq-more-r"><a href="#demo" class="btn p">Solicitar demo</a></div></div>
+        <div class="fq-more"><b>¿Otra duda?</b><p>Cuéntanos cómo trabaja tu equipo y lo configuramos a tu flujo.</p><div class="fq-more-r"><a href="#demo" class="btn p">Solicitar demo</a></div></div>
       </div>
       <div class="rv d1 fq-l">
         <sc-for list="{{ faqs }}" as="f">
@@ -379,14 +380,14 @@
           <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px">
             <sc-for list="{{ demoPts }}" as="d"><span style="display:flex;gap:10px;align-items:center;font-size:15px;color:#4B4C58"><span class="chk">{{ I.checkXs }}</span>{{ d.t }}</span></sc-for>
           </div>
-          <div class="hl" style="background:#EAE2FD"><span class="hl-i">{{ I.calW }}</span><div><b>30 minutos con tu propio flujo</b><p>Cuéntanos qué hace tu equipo en campo y en la demo lo ves armado en HelmPoint, no un ejemplo genérico.</p></div></div>
+          <div class="hl" style="background:#EAE2FD"><span class="hl-i">{{ I.calW }}</span><div><b>30 minutos con tu propio flujo</b><p>Cuéntanos qué hace tu equipo en el día a día y en la demo lo ves armado en HelmPoint, no un ejemplo genérico.</p></div></div>
         </div>
         <div class="card" style="padding:28px;border-color:#ECECF1">
           <sc-if value="{{ notSent }}">
             <form onSubmit="{{ submit }}" style="display:flex;flex-direction:column;gap:14px">
               <label style="display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600">Nombre<input class="sx4" value="{{ name }}" onChange="{{ onName }}" placeholder="Tu nombre" style="height:48px;padding:0 16px;border-radius:12px;border:1px solid #D6D8DF;font-size:15px;outline:none;color:#111118;background:#FFFFFF" ></input></label>
               <label style="display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600">Correo electrónico<input class="sx5" type="email" value="{{ mail }}" onChange="{{ onMail }}" placeholder="nombre@empresa.com" style="height:48px;padding:0 16px;border-radius:12px;border:1px solid #D6D8DF;font-size:15px;outline:none;color:#111118;background:#FFFFFF" ></input></label>
-              <span style="font-size:13.5px;font-weight:600">¿Cuántas personas tienes en campo?</span>
+              <span style="font-size:13.5px;font-weight:600">¿Cuántas personas tiene tu operación?</span>
               <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px">
                 <sc-for list="{{ sizes }}" as="z"><button type="button" aria-pressed="{{ z.aria }}" onClick="{{ z.on }}" style="height:42px;border-radius:10px;border:{{ z.border }};background:{{ z.bg }};color:{{ z.fg }};font-size:14px;font-weight:600;cursor:pointer">{{ z.t }}</button></sc-for>
               </div>
@@ -418,7 +419,7 @@
     <div class="wrap foot-g" style="display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:32px;margin-top:40px">
       <div style="display:flex;flex-direction:column;gap:12px">
         <span style="display:flex;align-items:center;gap:9px"><svg width="26" height="28" viewBox="62 44 230 242" fill="none" style="color:#111118"><rect x="132" y="50" width="12" height="28" rx="6" fill="#7C3AED"></rect><rect x="132" y="158" width="12" height="28" rx="6" fill="currentColor"></rect><rect x="70" y="112" width="28" height="12" rx="6" fill="currentColor"></rect><rect x="178" y="112" width="28" height="12" rx="6" fill="currentColor"></rect><rect x="-8" y="-5" width="16" height="10" rx="5" fill="currentColor" transform="translate(102 82) rotate(45)"></rect><rect x="-8" y="-5" width="16" height="10" rx="5" fill="currentColor" transform="translate(174 82) rotate(-45)"></rect><rect x="-8" y="-5" width="16" height="10" rx="5" fill="currentColor" transform="translate(102 154) rotate(-45)"></rect><rect x="-8" y="-5" width="16" height="10" rx="5" fill="currentColor" transform="translate(174 154) rotate(45)"></rect><circle cx="138" cy="118" r="27" stroke="currentColor" stroke-width="13"></circle><circle cx="138" cy="118" r="7" fill="currentColor"></circle><g fill="currentColor"><circle cx="138" cy="197" r="7"></circle><circle cx="152" cy="211" r="7"></circle><circle cx="173" cy="211" r="7"></circle><circle cx="195" cy="207" r="7"></circle><circle cx="217" cy="203" r="7"></circle><circle cx="238" cy="202" r="7"></circle></g><circle cx="252" cy="247" r="32" fill="#7C3AED"></circle><circle cx="252" cy="247" r="16" fill="#FFFFFF"></circle><circle cx="252" cy="247" r="8" fill="#7C3AED"></circle></svg><span style="font-size:19px;font-weight:800;letter-spacing:-0.04em">HelmPoint</span></span>
-        <span style="font-size:14px;color:#7E7F8C;max-width:280px;line-height:1.5">La app para tu equipo en campo y el panel para quien lo dirige.</span>
+        <span style="font-size:14px;color:#7E7F8C;max-width:280px;line-height:1.5">La app para tu equipo de operación y el panel para quien lo dirige.</span>
       </div>
       <sc-for list="{{ footCols }}" as="c">
         <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:13px;font-weight:700;color:#111118">{{ c.t }}</span><sc-for list="{{ c.items }}" as="i"><a href="{{ i.h }}" onClick="{{ i.on }}" class="foot-a">{{ i.t }}</a></sc-for></div>
@@ -536,7 +537,7 @@
   <div class="a-nav"><span class="on">{{ v.I.cal }}Hoy</span><span>{{ v.I.pie }}Resumen</span><u>{{ v.I.plus }}</u><span>{{ v.I.bellN }}Avisos</span><span>{{ v.I.user }}Perfil</span></div>
 </div>
 </template>
-<script src="assets/icons.js?v=20261121b"></script>
-<script src="assets/app.js?v=20261121b"></script>
+<script src="assets/icons.js?v=20261130a"></script>
+<script src="assets/app.js?v=20261130a"></script>
 </body>
 </html>
