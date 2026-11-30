@@ -36,7 +36,7 @@ export default async function handler(req, res) {
     <h2 style="margin:0 0 12px;font-family:system-ui">Nueva solicitud de demo — HelmPoint</h2>
     <p><strong>Nombre:</strong> ${esc(name)}</p>
     <p><strong>Correo:</strong> <a href="mailto:${esc(email)}">${esc(email)}</a></p>
-    <p><strong>Tamaño del equipo en campo:</strong> ${esc(size)}</p>
+    <p><strong>Tamaño del equipo de operación:</strong> ${esc(size)}</p>
     ${useCaseBlock}
     <hr>
     <p style="color:#6b7280;font-size:12px">Enviado desde el formulario de la landing.</p>
