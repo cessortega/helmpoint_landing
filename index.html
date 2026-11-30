@@ -332,8 +332,8 @@
       </div>
       <div class="plans" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;align-items:stretch">
         <sc-for list="{{ plans }}" as="p">
-          <div class="card rv" style="padding:30px;border:{{ p.border }};display:flex;flex-direction:column;position:relative">
-            <sc-if value="{{ p.pop }}"><span style="position:absolute;top:22px;right:22px;height:26px;padding:0 10px;border-radius:999px;background:#F3EEFF;color:#5B21B6;font-size:12px;font-weight:700;display:flex;align-items:center">Más elegido</span></sc-if>
+          <div class="card rv plan {{ p.pcls }}" style="padding:30px;display:flex;flex-direction:column;position:relative">
+            <sc-if value="{{ p.pop }}"><span class="plan-badge">Más elegido</span></sc-if>
             <span style="font-size:19px;font-weight:700;letter-spacing:-0.02em">{{ p.name }}</span>
             <span style="font-size:14px;color:#7E7F8C;margin-top:4px;min-height:40px">{{ p.desc }}</span>
             <div style="display:flex;align-items:flex-end;gap:8px;margin-top:16px"><span style="font-size:42px;font-weight:800;letter-spacing:-0.04em;line-height:1">{{ p.price }}</span><sc-if value="{{ p.unit }}"><span style="display:flex;flex-direction:column;line-height:1.25;padding-bottom:4px"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7E7F8C">+ IVA</span><span style="font-size:13px;color:#7E7F8C">{{ p.unit }}</span></span></sc-if></div>
