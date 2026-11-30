@@ -298,5 +298,11 @@ section{scroll-margin-top:84px}
 @media (max-width:760px){.nav-links{display:none!important}.foot-g{grid-template-columns:1fr 1fr!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 .chk.no{background:#F4F4F7;color:#7E7F8C}
+#precios{background:linear-gradient(180deg,#FFFFFF 0,#F1F1F6 220px,#F1F1F6 calc(100% - 160px),#FFFFFF 100%)}
+.plan{border:1px solid #D4D5DF;background:#FFFFFF;box-shadow:0 2px 4px rgba(17,17,30,.05),0 22px 50px -24px rgba(17,17,30,.30)}
+.plan-pop{border:2px solid #7C3AED;background:linear-gradient(180deg,#F3ECFF 0%,#FFFFFF 40%);box-shadow:0 2px 4px rgba(17,17,30,.05),0 22px 50px -24px rgba(17,17,30,.30);z-index:1}
+.plan-pop.rv.in{transform:translateY(-10px)}
+.plan-badge{position:absolute;top:22px;right:22px;height:28px;padding:0 12px;border-radius:999px;background:linear-gradient(90deg,#7C3AED,#A855F7);color:#FFFFFF;font-size:12px;font-weight:700;display:flex;align-items:center;box-shadow:0 6px 16px -6px rgba(124,58,237,.6)}
+@media (max-width:980px){.plan-pop.rv.in{transform:none}}
 .plans-note{max-width:720px;margin:24px auto 0;text-align:center;font-size:14px;line-height:1.55;color:#7E7F8C}
 .plans-note b{color:#4B4C58}
